@@ -3,14 +3,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
 <channel><title>Raby ERP</title>
 <item>
-<title>Raby ERP 1.0.13</title>
-<pubDate>Thu, 17 Dec 2026 18:35:46 +0000</pubDate>
-<sparkle:version>16</sparkle:version>
-<sparkle:shortVersionString>1.0.13</sparkle:shortVersionString>
+<title>Raby ERP 1.0.14</title>
+<pubDate>Thu, 17 Dec 2026 19:45:58 +0000</pubDate>
+<sparkle:version>21</sparkle:version>
+<sparkle:shortVersionString>1.0.14</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<p>Set up a workspace from the command line and run it in the background after disk unlock.<br>透過命令列設定工作區，解鎖磁碟後在背景執行。</p>]]></description>
-<enclosure url="https://github.com/Ansonhkg/raby-releases/releases/download/v1.0.13/Raby-1.0.13-16.zip" length="226958979" type="application/octet-stream" sparkle:edSignature="ME/W4WDsjvtrnnwP3nPap8mT0jeaOrr7OtGCwo9G57KahiOiC62AFoA2AaPyGHFx/0fHlj9evuu0jnpA/3SbCg=="></enclosure>
+<description><![CDATA[<p>Raby checks for updates every 20 seconds while open. After an update, Raby restarts the workspace service if the runtime changed.</p>]]></description>
+<enclosure url="https://github.com/Ansonhkg/raby-releases/releases/download/v1.0.14/Raby-1.0.14-21.zip" length="226976723" type="application/octet-stream" sparkle:edSignature="Lto1LHDvohWwj0qMxewJUxQPk7E5u472kBnDfW+oud4UQMUryyHYtQ/VqlLspBVyoZxK9huupzU7P6EG2oVTAA=="></enclosure>
 </item></channel></rss><!-- sparkle-signatures:
-edSignature: BckhwtbG1JGzrhMqWMdi988p+MfOnC9sTeG/2yrWw3RmQssz0jy60IDNtvc/xhazqVcMhVwzokjBXJp+wOELAA==
-length: 1176
+edSignature: +3WcOtwEWRLydSCiE2nlo3jol/+MKijVb4Y30pODZE9K1hDhGf1tX/c5HvwFxP0rpTgeOS6WO4UtKJ4b7gypAg==
+length: 1147
 -->
