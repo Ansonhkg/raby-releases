@@ -3,14 +3,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
 <channel><title>Raby ERP</title>
 <item>
-<title>Raby ERP 1.0.14</title>
-<pubDate>Thu, 17 Dec 2026 19:45:58 +0000</pubDate>
-<sparkle:version>21</sparkle:version>
-<sparkle:shortVersionString>1.0.14</sparkle:shortVersionString>
+<title>Raby ERP 2.0.0</title>
+<pubDate>Fri, 18 Dec 2026 18:41:48 +0000</pubDate>
+<sparkle:version>22</sparkle:version>
+<sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<p>Raby checks for updates every 20 seconds while open. After an update, Raby restarts the workspace service if the runtime changed.</p>]]></description>
-<enclosure url="https://github.com/Ansonhkg/raby-releases/releases/download/v1.0.14/Raby-1.0.14-21.zip" length="226976723" type="application/octet-stream" sparkle:edSignature="Lto1LHDvohWwj0qMxewJUxQPk7E5u472kBnDfW+oud4UQMUryyHYtQ/VqlLspBVyoZxK9huupzU7P6EG2oVTAA=="></enclosure>
+<description><![CDATA[<p>Raby now uses Private Harness for AI chat and scheduled tasks. Your records, screens and approval steps stay the same.<br>Raby 現在使用 Private Harness 處理 AI 對話和排程任務。現有記錄、畫面和審批步驟維持不變。</p>]]></description>
+<enclosure url="https://github.com/Ansonhkg/raby-releases/releases/download/v2.0.0/Raby-2.0.0-22.zip" length="243621238" type="application/octet-stream" sparkle:edSignature="Yy/d9wGKdaVjleMV7PT3oHmR8rqE3KsceR47+4ZSiA+0C1tCmrImXcxgKynYRDMRdukE4/ONjEAx6CXtgMHqBw=="></enclosure>
 </item></channel></rss><!-- sparkle-signatures:
-edSignature: +3WcOtwEWRLydSCiE2nlo3jol/+MKijVb4Y30pODZE9K1hDhGf1tX/c5HvwFxP0rpTgeOS6WO4UtKJ4b7gypAg==
-length: 1147
+edSignature: 2k9LGX1tBbWF5YMVM4yxMWW2rztUnEgFuSM8gh8tQpRd+yA+tArrFFKMRkBNjhosTegkBugx6Oy/zVp+o9wfAg==
+length: 1255
 -->
