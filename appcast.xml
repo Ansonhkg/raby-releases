@@ -3,14 +3,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
 <channel><title>Raby ERP</title>
 <item>
-<title>Raby ERP 2.0.0</title>
-<pubDate>Fri, 18 Dec 2026 18:41:48 +0000</pubDate>
-<sparkle:version>22</sparkle:version>
-<sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+<title>Raby ERP 2.0.2</title>
+<pubDate>Sat, 19 Dec 2026 19:42:46 +0000</pubDate>
+<sparkle:version>24</sparkle:version>
+<sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<p>Raby now uses Private Harness for AI chat and scheduled tasks. Your records, screens and approval steps stay the same.<br>Raby 現在使用 Private Harness 處理 AI 對話和排程任務。現有記錄、畫面和審批步驟維持不變。</p>]]></description>
-<enclosure url="https://github.com/Ansonhkg/raby-releases/releases/download/v2.0.0/Raby-2.0.0-22.zip" length="243621238" type="application/octet-stream" sparkle:edSignature="Yy/d9wGKdaVjleMV7PT3oHmR8rqE3KsceR47+4ZSiA+0C1tCmrImXcxgKynYRDMRdukE4/ONjEAx6CXtgMHqBw=="></enclosure>
+<description><![CDATA[<p>Open GridCraft and PDFCraft from Applications. Use the arrows to expand the editor. Select × to return to the same file. Hide chat to make more space. This update includes the Harness browser, automation, feedback tools and a fix for dictation. The experimental editors allow direct edits by default. Save a copy before you close a file.<br>在「應用程式」開啟 GridCraft 和 PDFCraft。按箭嘴展開編輯器，按 × 返回原本的檔案。收起對話面板可增加編輯空間。此更新包括瀏覽器、自動化和意見回饋工具，並修正聽寫顯示問題。實驗版編輯器預設允許助理直接修改檔案。關閉檔案前，請先儲存副本。</p>]]></description>
+<enclosure url="https://github.com/Ansonhkg/raby-releases/releases/download/v2.0.2/Raby-2.0.2-24.zip" length="419281444" type="application/octet-stream" sparkle:edSignature="uSbSylVc/zLitthPNl4JIigjxpEiUvKAKwiJbUn7U1XI785RwrayLp+he/zTBY9V7OerdwUFQp9wRx+bHIeJCg=="></enclosure>
 </item></channel></rss><!-- sparkle-signatures:
-edSignature: 2k9LGX1tBbWF5YMVM4yxMWW2rztUnEgFuSM8gh8tQpRd+yA+tArrFFKMRkBNjhosTegkBugx6Oy/zVp+o9wfAg==
-length: 1255
+edSignature: udirIuA1uo4vzU9vPnuvINtboHRS5Mb77rYk9U2iuBNBEs5z0KC3mkp8X4ztSb5g3NLWUfx8YkR1DatI1yN+CQ==
+length: 1695
 -->
