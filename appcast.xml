@@ -3,14 +3,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
 <channel><title>Raby ERP</title>
 <item>
-<title>Raby ERP 2.0.4</title>
-<pubDate>Sat, 19 Dec 2026 21:21:35 +0000</pubDate>
-<sparkle:version>26</sparkle:version>
-<sparkle:shortVersionString>2.0.4</sparkle:shortVersionString>
+<title>Raby ERP 2.0.5</title>
+<pubDate>Sat, 19 Dec 2026 23:25:14 +0000</pubDate>
+<sparkle:version>27</sparkle:version>
+<sparkle:shortVersionString>2.0.5</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<p>Select Browser to open Chromium on the right of your local Mac workspace. You and the assistant can use the same tab when you link a private chat. The browser keeps website data between sessions. You may need to sign in again after this update.<br>在 Mac 本機工作區按「瀏覽器」，即可在右側開啟 Chromium。連結私人對話後，你和助理可以使用同一個分頁。重新啟動後，瀏覽器會保留網站資料。更新後，你可能需要重新登入網站。</p>]]></description>
-<enclosure url="https://github.com/Ansonhkg/raby-releases/releases/download/v2.0.4/Raby-2.0.4-26.zip" length="419067393" type="application/octet-stream" sparkle:edSignature="oOaZAdsXSStoxGT7zrOKg/SlG9kBUl4nJaQxv2uzRwPzqNwOKs2VW3mt8hzxtAHg7jnEBHKO+ubWTpHkWyM9AQ=="></enclosure>
+<description><![CDATA[<p>Open Settings → Business rules to see the Raby operations and their access levels. This smaller download excludes the experimental PDFCraft and GridCraft editors.<br>前往「設定」查看業務規則、操作及存取權限。此版本不包含實驗中的 PDFCraft 和 GridCraft，下載檔案更小。</p>]]></description>
+<enclosure url="https://github.com/Ansonhkg/raby-releases/releases/download/v2.0.5/Raby-2.0.5-27.zip" length="383891673" type="application/octet-stream" sparkle:edSignature="GEL3yssStnfUuqQTGc4jV25DlDb8u1GGznpd1A48fpLd507SdSu+2Vd/qPUyU43iW6zWNLAm0wYzCWs6blgjAA=="></enclosure>
 </item></channel></rss><!-- sparkle-signatures:
-edSignature: 4/OhZwuJpfST+IAFLzoIGCGlbbIbioXch2f0bKakdks9R0gxY0eaAdoc3RgvN58pjwheVHy3Lr0Tc8YQYo6ADw==
-length: 1504
+edSignature: 0GOqLWr/ZIkjT4wBkRYCi0/hJqVdjpjbbK9+tXrNX7t5x0P2r0rdLmmSHw3kU/VuuXsv93DhZOk0m96tzXT1Cg==
+length: 1322
 -->
