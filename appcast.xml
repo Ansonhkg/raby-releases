@@ -3,14 +3,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
 <channel><title>Raby ERP</title>
 <item>
-<title>Raby ERP 2.0.3</title>
-<pubDate>Sat, 19 Dec 2026 20:40:49 +0000</pubDate>
-<sparkle:version>25</sparkle:version>
-<sparkle:shortVersionString>2.0.3</sparkle:shortVersionString>
+<title>Raby ERP 2.0.4</title>
+<pubDate>Sat, 19 Dec 2026 21:21:35 +0000</pubDate>
+<sparkle:version>26</sparkle:version>
+<sparkle:shortVersionString>2.0.4</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<p>Select Browser to open a live page on the right of your current Mac window. Link the tab to a private chat to let the assistant use the same page. Hide the panel to disconnect. Reopen it to return to the same tab. The browser uses a separate WebKit session. You may need to sign in again.<br>按「瀏覽器」即可在目前的 Mac 視窗右側開啟網頁。將分頁連結至私人對話，助理就能操作同一個網頁。收起面板即可中斷連結。再次開啟面板時，原有分頁會保留。瀏覽器使用獨立的 WebKit 工作階段，你可能需要重新登入網站。</p>]]></description>
-<enclosure url="https://github.com/Ansonhkg/raby-releases/releases/download/v2.0.3/Raby-2.0.3-25.zip" length="419336587" type="application/octet-stream" sparkle:edSignature="r8OAeYhhwa1iPjEGtTxI0Jq7C7u8KaPyzSGzSy2+8h1mMD+JP2ElxMIc7WlLnfQxDX9rFLnkSB/0nlOyC/mwAw=="></enclosure>
+<description><![CDATA[<p>Select Browser to open Chromium on the right of your local Mac workspace. You and the assistant can use the same tab when you link a private chat. The browser keeps website data between sessions. You may need to sign in again after this update.<br>在 Mac 本機工作區按「瀏覽器」，即可在右側開啟 Chromium。連結私人對話後，你和助理可以使用同一個分頁。重新啟動後，瀏覽器會保留網站資料。更新後，你可能需要重新登入網站。</p>]]></description>
+<enclosure url="https://github.com/Ansonhkg/raby-releases/releases/download/v2.0.4/Raby-2.0.4-26.zip" length="419067393" type="application/octet-stream" sparkle:edSignature="oOaZAdsXSStoxGT7zrOKg/SlG9kBUl4nJaQxv2uzRwPzqNwOKs2VW3mt8hzxtAHg7jnEBHKO+ubWTpHkWyM9AQ=="></enclosure>
 </item></channel></rss><!-- sparkle-signatures:
-edSignature: We88ZmJK07eF/GOJPMymg5Q/hS1++UV671tPA+cbl5rq+YYW9POWjMddT4twk9xPLXPp/UnskN+nkWij8C8HDQ==
-length: 1607
+edSignature: 4/OhZwuJpfST+IAFLzoIGCGlbbIbioXch2f0bKakdks9R0gxY0eaAdoc3RgvN58pjwheVHy3Lr0Tc8YQYo6ADw==
+length: 1504
 -->
